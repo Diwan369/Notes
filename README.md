@@ -1,4 +1,4 @@
-# Notes App - Django
+# Notes
 
 A feature-rich notes management application built with Django that allows users to create, edit, and manage notes with a robust recycle bin system.
 
